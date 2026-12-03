@@ -1,11 +1,124 @@
 {
-  "mod_elements": [],
+  "mod_elements": [
+    {
+      "name": "Welcome",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "welcome",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/client/gui/WelcomeScreen.java",
+          "src/main/java/net/mcreator/lilyandjunoproject/network/WelcomeButtonMessage.java",
+          "src/main/java/net/mcreator/lilyandjunoproject/world/inventory/WelcomeMenu.java"
+        ]
+      }
+    },
+    {
+      "name": "WelcomePopup",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "welcome_popup",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/procedures/WelcomePopupProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "PopupSeen",
+      "type": "attribute",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popup_seen",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "WelcomePopupBeginButton",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "welcome_popup_begin_button",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/procedures/WelcomePopupBeginButtonProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Troll",
+      "type": "damagetype",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/damage_type/troll.json"
+        ]
+      }
+    }
+  ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {},
   "tab_element_order": {},
   "language_map": {
-    "en_us": {}
+    "en_us": {
+      "gui.lily_and_juno_project.welcome.label_welcome_to_our_mod": "Welcome to our mod!",
+      "attribute.lily_and_juno_project.popup_seen": "Popup Seen",
+      "gui.lily_and_juno_project.welcome.label_we_hope_youll_have_fun": "We hope you\u0027ll have fun.",
+      "gui.lily_and_juno_project.welcome.label_empty": ":)",
+      "death.attack.troll": "%1$s didn\u0027t get good lmao",
+      "death.attack.troll.player": "%1$s died whilst trying to escape %2$s",
+      "death.attack.troll.item": "%1$s was killed by %2$s using %3$s",
+      "gui.lily_and_juno_project.welcome.button_lets_go": "Let\u0027s go!"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/lilyandjunoproject/init/LilyAndJunoProjectModMenus.java",
+      "src/main/java/net/mcreator/lilyandjunoproject/init/LilyAndJunoProjectModScreens.java",
+      "src/main/java/net/mcreator/lilyandjunoproject/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/lilyandjunoproject/init/LilyAndJunoProjectModAttributes.java",
+      "src/main/java/net/mcreator/lilyandjunoproject/LilyAndJunoProjectMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/neoforge.mods.toml"
+    ]
   },
   "foldersRoot": {
     "name": "~",

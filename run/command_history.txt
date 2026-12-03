@@ -1,0 +1,6 @@
+/data get entity @p popupSeen
+/data get entity @p nbt:popupSeen
+/help data
+/help data get entity
+/help data get entity target
+/attribute @p lily_and_juno_project:popup_seen get

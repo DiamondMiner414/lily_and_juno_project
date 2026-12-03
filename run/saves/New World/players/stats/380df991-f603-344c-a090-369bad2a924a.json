@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:short_grass": 4
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 660,
+      "minecraft:walk_one_cm": 1924,
+      "minecraft:leave_game": 2,
+      "minecraft:damage_taken": 50030,
+      "minecraft:play_time": 533,
+      "minecraft:damage_dealt": 65,
+      "minecraft:jump": 10,
+      "minecraft:time_since_death": 189,
+      "minecraft:sprint_one_cm": 812,
+      "minecraft:fall_one_cm": 1175,
+      "minecraft:total_world_time": 638,
+      "minecraft:fly_one_cm": 1494,
+      "minecraft:deaths": 1
+    }
+  },
+  "DataVersion": 5023
+}

@@ -1,0 +1,10 @@
+{
+  "gui.lily_and_juno_project.welcome.label_welcome_to_our_mod": "Welcome to our mod!",
+  "attribute.lily_and_juno_project.popup_seen": "Popup Seen",
+  "gui.lily_and_juno_project.welcome.label_we_hope_youll_have_fun": "We hope you'll have fun.",
+  "gui.lily_and_juno_project.welcome.label_empty": ":)",
+  "death.attack.troll": "%1$s didn't get good lmao",
+  "death.attack.troll.player": "%1$s died whilst trying to escape %2$s",
+  "death.attack.troll.item": "%1$s was killed by %2$s using %3$s",
+  "gui.lily_and_juno_project.welcome.button_lets_go": "Let's go!"
+}

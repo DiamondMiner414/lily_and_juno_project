@@ -1,0 +1,104 @@
+{
+  "mod_elements": [
+    {
+      "name": "Welcome",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "welcome",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/client/gui/WelcomeScreen.java",
+          "src/main/java/net/mcreator/lilyandjunoproject/world/inventory/WelcomeMenu.java"
+        ]
+      }
+    },
+    {
+      "name": "WelcomePopup",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "welcome_popup",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/procedures/WelcomePopupProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "PopupSeen",
+      "type": "attribute",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popup_seen",
+      "metadata": {
+        "files": []
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "gui.lily_and_juno_project.welcome.label_welcome_to_our_mod": "Welcome to our mod!",
+      "attribute.lily_and_juno_project.popup_seen": "Popup Seen",
+      "gui.lily_and_juno_project.welcome.label_we_hope_youll_have_fun": "We hope you\u0027ll have fun.",
+      "gui.lily_and_juno_project.welcome.label_empty": ":)"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/lilyandjunoproject/init/LilyAndJunoProjectModMenus.java",
+      "src/main/java/net/mcreator/lilyandjunoproject/init/LilyAndJunoProjectModScreens.java",
+      "src/main/java/net/mcreator/lilyandjunoproject/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/lilyandjunoproject/init/LilyAndJunoProjectModAttributes.java",
+      "src/main/java/net/mcreator/lilyandjunoproject/LilyAndJunoProjectMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/neoforge.mods.toml"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "lily_and_juno_project",
+    "modName": "Lily and Juno project",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-26.3",
+    "modElementsPackage": "net.mcreator.lilyandjunoproject"
+  },
+  "mcreatorVersion": 202600348716
+}
