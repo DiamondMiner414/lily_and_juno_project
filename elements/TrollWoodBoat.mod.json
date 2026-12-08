@@ -1,0 +1,14 @@
+{
+  "_fv": 92,
+  "_type": "specialentity",
+  "definition": {
+    "entityType": "Boat",
+    "name": "Troll Wood Boat",
+    "rarity": "COMMON",
+    "creativeTabs": [
+      "TOOLS"
+    ],
+    "entityTexture": "troll_wood_boat",
+    "itemTexture": "troll_wood_boat"
+  }
+}

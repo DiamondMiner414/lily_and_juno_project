@@ -1,0 +1,208 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.5,
+  "downfall": 0.5,
+  "effects": {
+    "foliage_color": -16751002,
+    "grass_color": -16711681,
+    "water_color": -13369549,
+    "dry_foliage_color": -1
+  },
+  "attributes": {
+    "minecraft:audio/ambient_sounds": {
+      "loop": "ambient.cave",
+      "mood": {
+        "sound": "block.chest.open",
+        "tick_delay": 6000,
+        "block_search_extent": 8,
+        "offset": 2
+      },
+      "additions": {
+        "sound": "block.glass.break",
+        "tick_chance": 0.0111
+      }
+    },
+    "minecraft:visual/ambient_particles": {
+      "modifier": "append",
+      "argument": [
+        {
+          "particle": {
+            "type": "explosion"
+          },
+          "probability": 0.000005
+        }
+      ]
+    },
+    "minecraft:visual/sky_color": -65536,
+    "minecraft:visual/fog_color": -205,
+    "minecraft:visual/water_fog_color": -16777216,
+    "minecraft:gameplay/natural_mob_spawns": {
+      "modifier": "overlay",
+      "argument": {
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "creeper",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "bogged",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "breeze",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "enderman",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "evoker",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "giant",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "llama",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "magma_cube",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "pillager",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "skeleton",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "cave_spider",
+              "weight": 20,
+              "count": 4
+            }
+          ],
+          "creature": [
+            {
+              "type": "armadillo",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "bat",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "frog",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "goat",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "wolf",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "pig",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "camel",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "chicken",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "cow",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "fox",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "horse",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "mooshroom",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "panda",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "parrot",
+              "weight": 20,
+              "count": 4
+            },
+            {
+              "type": "sniffer",
+              "weight": 20,
+              "count": 4
+            }
+          ],
+          "ambient": [],
+          "axolotls": [],
+          "underground_water_creature": [],
+          "water_creature": [],
+          "water_ambient": [],
+          "misc": []
+        },
+        "spawn_costs": {}
+      }
+    }
+  },
+  "carvers": [],
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:ore_infested"
+    ],
+    [],
+    [
+      "lily_and_juno_project:troll_biome_tree",
+      "minecraft:patch_tall_grass",
+      "minecraft:patch_dead_bush_2"
+    ],
+    []
+  ]
+}

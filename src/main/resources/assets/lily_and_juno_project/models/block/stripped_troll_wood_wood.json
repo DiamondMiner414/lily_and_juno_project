@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "lily_and_juno_project:block/stripped_troll_wood_log",
+    "particle": "lily_and_juno_project:block/stripped_troll_wood_log"
+  }
+}

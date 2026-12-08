@@ -20,8 +20,7 @@ import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.FriendlyByteBuf;
 
-import net.mcreator.lilyandjunoproject.init.LilyAndJunoProjectModMenus;
-import net.mcreator.lilyandjunoproject.init.LilyAndJunoProjectModAttributes;
+import net.mcreator.lilyandjunoproject.init.*;
 
 import javax.annotation.Nullable;
 
@@ -49,6 +48,10 @@ public class LilyAndJunoProjectMod {
 		// End of user code block mod constructor
 		NeoForge.EVENT_BUS.register(this);
 		modEventBus.addListener(this::registerNetworking);
+		LilyAndJunoProjectModBlocks.REGISTRY.register(modEventBus);
+		LilyAndJunoProjectModItems.REGISTRY.register(modEventBus);
+		LilyAndJunoProjectModEntities.REGISTRY.register(modEventBus);
+		LilyAndJunoProjectModTabs.REGISTRY.register(modEventBus);
 		LilyAndJunoProjectModMenus.REGISTRY.register(modEventBus);
 		LilyAndJunoProjectModAttributes.REGISTRY.register(modEventBus);
 		// Start of user code block mod init

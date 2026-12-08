@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "lily_and_juno_project:block/troll_wood_wall_hanging_sign",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "lily_and_juno_project:block/troll_wood_wall_hanging_sign",
+      "y": 270
+    },
+    "facing=south": {
+      "model": "lily_and_juno_project:block/troll_wood_wall_hanging_sign"
+    },
+    "facing=west": {
+      "model": "lily_and_juno_project:block/troll_wood_wall_hanging_sign",
+      "y": 90
+    }
+  }
+}

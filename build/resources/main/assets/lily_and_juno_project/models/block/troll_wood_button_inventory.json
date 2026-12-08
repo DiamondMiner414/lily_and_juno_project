@@ -1,0 +1,7 @@
+{
+  "parent": "block/button_inventory",
+  "textures": {
+    "texture": "lily_and_juno_project:block/troll_wood_planks",
+    "particle": "lily_and_juno_project:block/troll_wood_planks"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_sign",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    " b "
+  ],
+  "key": {
+    "a": "lily_and_juno_project:troll_wood_planks",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "lily_and_juno_project:troll_wood_sign",
+    "count": 3
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "lily_and_juno_project:troll_wood_wood",
+    "lily_and_juno_project:troll_wood_fence_gate",
+    "lily_and_juno_project:troll_wood_stairs",
+    "lily_and_juno_project:troll_wood_trapdoor",
+    "lily_and_juno_project:troll_wood_slab",
+    "lily_and_juno_project:troll_wood_hanging_sign",
+    "lily_and_juno_project:troll_wood_planks",
+    "lily_and_juno_project:stripped_troll_wood_wood",
+    "lily_and_juno_project:troll_wood_log",
+    "lily_and_juno_project:stripped_troll_wood_log",
+    "lily_and_juno_project:troll_wood_wall_hanging_sign",
+    "lily_and_juno_project:troll_wood_fence",
+    "lily_and_juno_project:troll_wood_pressure_plate",
+    "lily_and_juno_project:troll_wood_door"
+  ]
+}

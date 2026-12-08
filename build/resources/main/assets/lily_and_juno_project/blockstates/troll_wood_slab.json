@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "lily_and_juno_project:block/troll_wood_slab"
+    },
+    "type=top": {
+      "model": "lily_and_juno_project:block/troll_wood_slab_top"
+    },
+    "type=double": {
+      "model": "lily_and_juno_project:block/troll_wood_slab_full"
+    }
+  }
+}

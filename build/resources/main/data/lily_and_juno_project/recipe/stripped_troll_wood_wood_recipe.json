@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bark",
+  "category": "building",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": "lily_and_juno_project:stripped_troll_wood_log"
+  },
+  "result": {
+    "id": "lily_and_juno_project:stripped_troll_wood_wood",
+    "count": 3
+  }
+}

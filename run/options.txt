@@ -2,13 +2,13 @@ version:5023
 ao:false
 biomeBlendRadius:2
 chunkSectionFadeInTime:0.75
-cutoutLeaves:false
+cutoutLeaves:true
 enableVsync:false
 entityDistanceScaling:1.0
 entityShadows:true
 forceUnicodeFont:false
 japaneseGlyphVariants:false
-fov:0.0
+fov:1.0
 fovEffectScale:1.0
 darknessEffectScale:1.0
 glintSpeed:0.5
@@ -41,7 +41,7 @@ vignette:false
 weatherRadius:5
 autoJump:false
 rotateWithMinecart:false
-operatorItemsTab:false
+operatorItemsTab:true
 autoSuggestions:true
 chatColors:true
 chatLinks:true
@@ -61,7 +61,7 @@ sprintWindow:7
 darkMojangStudiosBackground:false
 hideLightningFlashes:false
 hideSplashTexts:false
-mouseSensitivity:0.5
+mouseSensitivity:1.0
 damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
@@ -89,10 +89,10 @@ notificationDisplayTime:1.0
 useNativeTransport:true
 mainHand:"right"
 attackIndicator:1
-tutorialStep:find_tree
+tutorialStep:none
 mouseWheelSensitivity:1.0
 allowCursorChanges:true
-quitShortcuts:true
+quitShortcuts:false
 ctrlClickEmulatesRightClick:false
 glDebugVerbosity:1
 skipMultiplayerWarning:false

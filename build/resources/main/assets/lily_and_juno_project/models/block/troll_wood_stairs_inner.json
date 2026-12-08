@@ -1,0 +1,9 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "particle": "lily_and_juno_project:block/troll_wood_planks",
+    "bottom": "lily_and_juno_project:block/troll_wood_planks",
+    "top": "lily_and_juno_project:block/troll_wood_planks",
+    "side": "lily_and_juno_project:block/troll_wood_planks"
+  }
+}

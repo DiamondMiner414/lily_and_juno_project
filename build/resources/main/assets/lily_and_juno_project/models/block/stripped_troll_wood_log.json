@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "lily_and_juno_project:block/stripped_troll_wood_log_top",
+    "up": "lily_and_juno_project:block/stripped_troll_wood_log_top",
+    "north": "lily_and_juno_project:block/stripped_troll_wood_log",
+    "east": "lily_and_juno_project:block/stripped_troll_wood_log",
+    "south": "lily_and_juno_project:block/stripped_troll_wood_log",
+    "west": "lily_and_juno_project:block/stripped_troll_wood_log",
+    "particle": "lily_and_juno_project:block/stripped_troll_wood_log"
+  }
+}

@@ -4,12 +4,21 @@
   "workspacePanelSortAscending": true,
   "projectBrowserState": {
     "expandedPaths": [
-      "[, Lily and Juno project]"
+      "[, Lily and Juno project]",
+      "[, Lily and Juno project, Source (Gradle)]",
+      "[, Lily and Juno project, Source (Gradle), /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net]",
+      "[, Lily and Juno project, Source (Gradle), /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator]",
+      "[, Lily and Juno project, Source (Gradle), /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator/lilyandjunoproject]",
+      "[, Lily and Juno project, Source (Gradle), /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator/lilyandjunoproject, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator/lilyandjunoproject/client]",
+      "[, Lily and Juno project, Source (Gradle), /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator/lilyandjunoproject, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator/lilyandjunoproject/client, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator/lilyandjunoproject/client/gui]",
+      "[, Lily and Juno project, Source (Gradle), /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator/lilyandjunoproject, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator/lilyandjunoproject/init]",
+      "[, Lily and Juno project, Source (Gradle), /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator/lilyandjunoproject, /Users/oldest/MCreatorWorkspaces/lily_and_juno_project/src/main/java/net/mcreator/lilyandjunoproject/procedures]"
     ]
   },
   "leftDockState": {
+    "expandedDock": "project_browser",
     "dockSizes": {
-      "project_browser": 280,
+      "project_browser": 45,
       "local_history": 280
     }
   },

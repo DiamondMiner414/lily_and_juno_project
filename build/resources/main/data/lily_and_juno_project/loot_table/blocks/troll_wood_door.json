@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "lily_and_juno_project:blocks/troll_wood_door",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lily_and_juno_project:troll_wood_door",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "lily_and_juno_project:troll_wood_door",
+            "state": {
+              "half": "lower"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

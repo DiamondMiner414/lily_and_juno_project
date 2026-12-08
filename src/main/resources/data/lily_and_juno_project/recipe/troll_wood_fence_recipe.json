@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_fence",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "aba"
+  ],
+  "key": {
+    "a": "lily_and_juno_project:troll_wood_planks",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "lily_and_juno_project:troll_wood_fence",
+    "count": 3
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "boat",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "aaa"
+  ],
+  "key": {
+    "a": "lily_and_juno_project:troll_wood_planks"
+  },
+  "result": {
+    "id": "lily_and_juno_project:troll_wood_boat",
+    "count": 1
+  }
+}

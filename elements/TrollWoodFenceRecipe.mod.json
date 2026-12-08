@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "wooden_fence",
+    "unlockingItems": [
+      "CUSTOM:TrollWoodPlanks"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "CUSTOM:TrollWoodPlanks",
+      "Items.STICK",
+      "CUSTOM:TrollWoodPlanks",
+      "CUSTOM:TrollWoodPlanks",
+      "Items.STICK",
+      "CUSTOM:TrollWoodPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:TrollWoodFence",
+    "name": "troll_wood_fence_recipe",
+    "namespace": "mod"
+  }
+}

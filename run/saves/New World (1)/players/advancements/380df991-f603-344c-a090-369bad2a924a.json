@@ -1,0 +1,270 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-07 14:30:23 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:forest": "2026-12-07 14:30:49 -0500",
+      "minecraft:taiga": "2026-12-07 14:30:25 -0500",
+      "minecraft:lush_caves": "2026-12-07 14:31:24 -0500",
+      "minecraft:dripstone_caves": "2026-12-07 14:34:52 -0500"
+    },
+    "done": false
+  },
+  "minecraft:end/elytra": {
+    "criteria": {
+      "elytra": "2026-12-07 14:31:29 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-12-07 14:31:37 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 14:32:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-12-07 14:32:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 14:32:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 14:32:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 14:32:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 14:32:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 14:32:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 14:32:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/pale_oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 14:32:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/poplar_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 14:32:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-12-07 14:32:56 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/charcoal": {
+    "criteria": {
+      "has_log": "2026-12-07 14:33:01 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_planks_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:01 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_wood_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:01 -0500"
+    },
+    "done": true
+  },
+  "minecraft:story/root": {
+    "criteria": {
+      "crafting_table": "2026-12-07 14:33:05 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/barrel": {
+    "criteria": {
+      "has_planks": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/chest": {
+    "criteria": {
+      "has_lots_of_items": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick": {
+    "criteria": {
+      "has_planks": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_boat_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_button_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_door_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_fence_gate_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_fence_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_pressure_plate_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_sign_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_slab_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_stairs_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_trapdoor_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:33:09 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_chest_raft": {
+    "criteria": {
+      "has_boat": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/pale_oak_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/poplar_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "lily_and_juno_project:recipes/troll_wood_chest_boat_recipe": {
+    "criteria": {
+      "has_ingredient_0": "2026-12-07 14:34:03 -0500"
+    },
+    "done": true
+  },
+  "DataVersion": 5023
+}

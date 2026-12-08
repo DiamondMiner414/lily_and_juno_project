@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_orientable_trapdoor_open",
+  "textures": {
+    "texture": "lily_and_juno_project:block/troll_wood_trapdoor",
+    "particle": "lily_and_juno_project:block/troll_wood_trapdoor"
+  }
+}

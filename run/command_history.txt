@@ -4,3 +4,19 @@
 /help data get entity
 /help data get entity target
 /attribute @p lily_and_juno_project:popup_seen get
+/locate biome lily_and_juno_project:troll_biome
+/tp @s 98 105 -120
+/time set mid
+/time set minecraft:midnight
+/gamerule advance_time false
+/effect give @p minecraft:night_vision infinite 1 true
+/gamemode spectator
+/resettrollmod
+/attribute @p lily_and_juno_project:popup_seen get
+/gamemode creative
+/spawnpoint @p ~ ~ ~
+/gamerule keep_inventory true
+/attribute @p lily_and_juno_project:popup_seen get
+/gamemode survival
+/gamemode creative
+/effect give @p minecraft:night_vision infinite 1 true

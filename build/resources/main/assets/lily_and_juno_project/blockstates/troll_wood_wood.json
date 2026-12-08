@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "lily_and_juno_project:block/troll_wood_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "lily_and_juno_project:block/troll_wood_wood"
+    },
+    "axis=z": {
+      "model": "lily_and_juno_project:block/troll_wood_wood",
+      "x": 90
+    }
+  }
+}

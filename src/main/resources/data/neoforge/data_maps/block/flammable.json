@@ -1,0 +1,44 @@
+{
+  "values": {
+    "lily_and_juno_project:troll_wood_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "lily_and_juno_project:troll_wood_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "lily_and_juno_project:stripped_troll_wood_log": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "lily_and_juno_project:stripped_troll_wood_wood": {
+      "burn_odds": 5,
+      "ignite_odds": 5
+    },
+    "lily_and_juno_project:troll_wood_planks": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "lily_and_juno_project:troll_wood_leaves": {
+      "burn_odds": 60,
+      "ignite_odds": 30
+    },
+    "lily_and_juno_project:troll_wood_stairs": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "lily_and_juno_project:troll_wood_slab": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "lily_and_juno_project:troll_wood_fence": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    },
+    "lily_and_juno_project:troll_wood_fence_gate": {
+      "burn_odds": 20,
+      "ignite_odds": 5
+    }
+  }
+}

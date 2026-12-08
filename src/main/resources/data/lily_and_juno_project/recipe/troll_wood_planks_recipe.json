@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "category": "building",
+  "ingredients": [
+    "#lily_and_juno_project:troll_wood_logs"
+  ],
+  "result": {
+    "id": "lily_and_juno_project:troll_wood_planks",
+    "count": 4
+  }
+}

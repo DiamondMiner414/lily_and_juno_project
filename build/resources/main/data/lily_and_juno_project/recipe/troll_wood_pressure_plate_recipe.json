@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_pressure_plate",
+  "category": "redstone",
+  "pattern": [
+    "aa"
+  ],
+  "key": {
+    "a": "lily_and_juno_project:troll_wood_planks"
+  },
+  "result": {
+    "id": "lily_and_juno_project:troll_wood_pressure_plate",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "block/template_wall_sign",
+  "textures": {
+    "all": "lily_and_juno_project:block/signs/troll_wood_sign",
+    "particle": "lily_and_juno_project:block/troll_wood_planks"
+  }
+}

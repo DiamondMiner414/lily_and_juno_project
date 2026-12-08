@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "chest_boat",
+  "category": "misc",
+  "ingredients": [
+    "lily_and_juno_project:troll_wood_boat",
+    "minecraft:chest"
+  ],
+  "result": {
+    "id": "lily_and_juno_project:troll_wood_chest_boat",
+    "count": 1
+  }
+}
