@@ -4,13 +4,19 @@
   "pools": [
     {
       "rolls": 1,
-      "condition": {
-        "type": "minecraft:survives_explosion"
-      },
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "lily_and_juno_project:troll_wood_stairs"
+          "name": "minecraft:acacia_fence",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": 14
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ]
         }
       ]
     }

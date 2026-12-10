@@ -714,6 +714,30 @@
           "src/main/java/net/mcreator/lilyandjunoproject/command/ResetTrollModCommand.java"
         ]
       }
+    },
+    {
+      "name": "DeathCounter",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "death_counter",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/DeathCounter.java"
+        ]
+      }
+    },
+    {
+      "name": "DeathsCommand",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "deaths_command",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/DeathsCommand.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -731,7 +755,6 @@
       "~TrollWoodFenceGate@CUSTOM:TrollWoodFenceGate",
       "~TrollWoodFence@CUSTOM:TrollWoodFence",
       "~TrollWoodSlab@CUSTOM:TrollWoodSlab",
-      "~TrollWoodStairs@CUSTOM:TrollWoodStairs",
       "~TrollWoodPlanks@CUSTOM:TrollWoodPlanks",
       "~StrippedTrollWoodWood@CUSTOM:StrippedTrollWoodWood",
       "~StrippedTrollWoodLog@CUSTOM:StrippedTrollWoodLog",
@@ -739,6 +762,7 @@
       "~TrollWoodLog@CUSTOM:TrollWoodLog"
     ],
     "BLOCKS:minecraft:blocks_motion_no_leaves": [
+      "~TrollWoodStairs@CUSTOM:TrollWoodStairs",
       "~TrollWoodHangingSign@CUSTOM:TrollWoodHangingSign",
       "~TrollWoodHangingSign@CUSTOM:TrollWoodHangingSign.wall",
       "~TrollWoodPressurePlate@CUSTOM:TrollWoodPressurePlate",
@@ -747,7 +771,6 @@
       "~TrollWoodFenceGate@CUSTOM:TrollWoodFenceGate",
       "~TrollWoodFence@CUSTOM:TrollWoodFence",
       "~TrollWoodSlab@CUSTOM:TrollWoodSlab",
-      "~TrollWoodStairs@CUSTOM:TrollWoodStairs",
       "~TrollWoodPlanks@CUSTOM:TrollWoodPlanks",
       "~StrippedTrollWoodWood@CUSTOM:StrippedTrollWoodWood",
       "~StrippedTrollWoodLog@CUSTOM:StrippedTrollWoodLog",
@@ -779,13 +802,11 @@
       "CUSTOM:TrollWoodPlanks"
     ],
     "BLOCKS:minecraft:mineable/hoe": [
+      "~TrollWoodStairs@CUSTOM:TrollWoodStairs",
       "~TrollWoodLeaves@CUSTOM:TrollWoodLeaves"
     ],
     "BLOCKS:minecraft:leaves": [
       "~TrollWoodLeaves@CUSTOM:TrollWoodLeaves"
-    ],
-    "BLOCKS:minecraft:stairs": [
-      "~TrollWoodStairs@CUSTOM:TrollWoodStairs"
     ],
     "BLOCKS:minecraft:slabs": [
       "~TrollWoodSlab@CUSTOM:TrollWoodSlab"
@@ -855,6 +876,9 @@
     ],
     "BIOMES:minecraft:has_structure/ruined_portal_ocean": [
       "~TrollBiome@CUSTOM:TrollBiome"
+    ],
+    "BLOCKS:minecraft:stairs": [
+      "~TrollWoodStairs@CUSTOM:TrollWoodStairs"
     ]
   },
   "tab_element_order": {},

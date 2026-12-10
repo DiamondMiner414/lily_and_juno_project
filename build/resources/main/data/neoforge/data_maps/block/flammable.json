@@ -26,7 +26,7 @@
     },
     "lily_and_juno_project:troll_wood_stairs": {
       "burn_odds": 20,
-      "ignite_odds": 5
+      "ignite_odds": 50
     },
     "lily_and_juno_project:troll_wood_slab": {
       "burn_odds": 20,

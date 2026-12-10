@@ -45,6 +45,29 @@
         },
         "sound": "minecraft:item.axe.strip"
       }
+    },
+    "lily_and_juno_project:troll_wood_stairs": {
+      "transformer": "minecraft:axe",
+      "transform_data": {
+        "block_state_provider": {
+          "type": "minecraft:rule_based",
+          "rules": [
+            {
+              "if_true": {
+                "type": "minecraft:matching_blocks",
+                "blocks": "lily_and_juno_project:troll_wood_stairs"
+              },
+              "then": {
+                "type": "minecraft:copy_properties",
+                "source": {
+                  "id": "minecraft:sulfur_spike"
+                }
+              }
+            }
+          ]
+        },
+        "sound": "minecraft:item.axe.strip"
+      }
     }
   }
 }

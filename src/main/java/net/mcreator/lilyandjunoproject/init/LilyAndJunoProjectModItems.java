@@ -42,7 +42,7 @@ public class LilyAndJunoProjectModItems {
 		STRIPPED_TROLL_WOOD_WOOD = block(LilyAndJunoProjectModBlocks.STRIPPED_TROLL_WOOD_WOOD);
 		TROLL_WOOD_PLANKS = block(LilyAndJunoProjectModBlocks.TROLL_WOOD_PLANKS);
 		TROLL_WOOD_LEAVES = block(LilyAndJunoProjectModBlocks.TROLL_WOOD_LEAVES);
-		TROLL_WOOD_STAIRS = block(LilyAndJunoProjectModBlocks.TROLL_WOOD_STAIRS);
+		TROLL_WOOD_STAIRS = block(LilyAndJunoProjectModBlocks.TROLL_WOOD_STAIRS, new Item.Properties().stacksTo(63).fireResistant());
 		TROLL_WOOD_SLAB = block(LilyAndJunoProjectModBlocks.TROLL_WOOD_SLAB);
 		TROLL_WOOD_FENCE = block(LilyAndJunoProjectModBlocks.TROLL_WOOD_FENCE);
 		TROLL_WOOD_FENCE_GATE = block(LilyAndJunoProjectModBlocks.TROLL_WOOD_FENCE_GATE);
