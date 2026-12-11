@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "lily_and_juno_project:block/troll_ore_ore_block",
+    "particle": "lily_and_juno_project:block/troll_ore_ore_block"
+  }
+}

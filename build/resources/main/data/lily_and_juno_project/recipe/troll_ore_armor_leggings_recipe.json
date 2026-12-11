@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aaa",
+    "a a",
+    "a a"
+  ],
+  "key": {
+    "a": "lily_and_juno_project:troll_ore_ingot"
+  },
+  "result": {
+    "id": "lily_and_juno_project:troll_ore_armor_leggings",
+    "count": 1
+  }
+}

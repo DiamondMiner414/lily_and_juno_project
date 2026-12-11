@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "aa",
+    " b",
+    " b"
+  ],
+  "key": {
+    "a": "lily_and_juno_project:troll_ore_ingot",
+    "b": "minecraft:stick"
+  },
+  "result": {
+    "id": "lily_and_juno_project:troll_ore_hoe",
+    "count": 1
+  }
+}

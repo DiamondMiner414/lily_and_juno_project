@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 0.07,
+  "cookingtime": 200,
+  "ingredient": "lily_and_juno_project:troll_ore_ore",
+  "result": {
+    "id": "lily_and_juno_project:troll_ore_ingot"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#is_overworld",
+  "features": "lily_and_juno_project:troll_ore_ore",
+  "step": "underground_ores"
+}

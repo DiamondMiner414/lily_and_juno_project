@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "lily_and_juno_project:troll_ore_block"
+  ],
+  "result": {
+    "id": "lily_and_juno_project:troll_ore_ingot",
+    "count": 9
+  }
+}

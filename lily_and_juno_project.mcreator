@@ -1117,8 +1117,8 @@
       "~TrollWoodWood@CUSTOM:TrollWoodWood"
     ],
     "BLOCKS:minecraft:blocks_motion_no_leaves": [
-      "~TrollOreBlock@CUSTOM:TrollOreBlock",
       "~TrollOreOre@CUSTOM:TrollOreOre",
+      "~TrollOreBlock@CUSTOM:TrollOreBlock",
       "~TrollWoodLog@CUSTOM:TrollWoodLog",
       "~TrollWoodStairs@CUSTOM:TrollWoodStairs",
       "~TrollWoodHangingSign@CUSTOM:TrollWoodHangingSign",
@@ -1238,12 +1238,12 @@
       "~TrollWoodStairs@CUSTOM:TrollWoodStairs"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
-      "~TrollOreBlock@CUSTOM:TrollOreBlock",
-      "~TrollOreOre@CUSTOM:TrollOreOre"
+      "~TrollOreOre@CUSTOM:TrollOreOre",
+      "~TrollOreBlock@CUSTOM:TrollOreBlock"
     ],
     "BLOCKS:minecraft:needs_stone_tool": [
-      "~TrollOreBlock@CUSTOM:TrollOreBlock",
-      "~TrollOreOre@CUSTOM:TrollOreOre"
+      "~TrollOreOre@CUSTOM:TrollOreOre",
+      "~TrollOreBlock@CUSTOM:TrollOreBlock"
     ],
     "ITEMS:minecraft:pickaxes": [
       "~TrollOrePickaxe@CUSTOM:TrollOrePickaxe"

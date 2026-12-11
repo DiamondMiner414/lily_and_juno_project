@@ -20,7 +20,7 @@ fullscreen:false
 exclusiveFullscreen:false
 macFullscreenMenuVisibility:false
 gamma:0.5
-guiScale:0
+guiScale:5
 debugGuiScale:0
 maxAnisotropyBit:2
 textureFiltering:0

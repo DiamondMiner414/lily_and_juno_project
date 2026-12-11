@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "lily_and_juno_project:item/troll_ore_axe"
+  }
+}
