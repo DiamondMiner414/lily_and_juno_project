@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smelting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:TrollOreOre"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.06999999999999999,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "",
+    "smeltingInputStack": "CUSTOM:TrollOreOre",
+    "smeltingReturnStack": "CUSTOM:TrollOreIngot",
+    "name": "troll_ore_ore_smelting",
+    "namespace": "mod"
+  }
+}

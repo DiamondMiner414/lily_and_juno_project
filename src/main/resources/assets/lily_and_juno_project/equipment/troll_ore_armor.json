@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "lily_and_juno_project:troll_ore_armor"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "lily_and_juno_project:troll_ore_armor"
+      }
+    ]
+  }
+}

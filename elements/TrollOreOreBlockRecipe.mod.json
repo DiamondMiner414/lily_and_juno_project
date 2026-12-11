@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:TrollOreIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:TrollOreIngot",
+      "CUSTOM:TrollOreIngot",
+      "CUSTOM:TrollOreIngot",
+      "CUSTOM:TrollOreIngot",
+      "CUSTOM:TrollOreIngot",
+      "CUSTOM:TrollOreIngot",
+      "CUSTOM:TrollOreIngot",
+      "CUSTOM:TrollOreIngot",
+      "CUSTOM:TrollOreIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:TrollOreBlock",
+    "name": "troll_ore_ore_block_recipe",
+    "namespace": "mod"
+  }
+}

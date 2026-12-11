@@ -107,7 +107,8 @@
           "src/main/resources/data/lily_and_juno_project/loot_table/blocks/troll_wood_log.json",
           "src/main/resources/assets/lily_and_juno_project/blockstates/troll_wood_log.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodWood",
@@ -124,7 +125,8 @@
           "src/main/resources/data/lily_and_juno_project/loot_table/blocks/troll_wood_wood.json",
           "src/main/java/net/mcreator/lilyandjunoproject/block/TrollWoodWoodBlock.java"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "StrippedTrollWoodLog",
@@ -141,7 +143,8 @@
           "src/main/java/net/mcreator/lilyandjunoproject/block/StrippedTrollWoodLogBlock.java",
           "src/main/resources/assets/lily_and_juno_project/blockstates/stripped_troll_wood_log.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "StrippedTrollWoodWood",
@@ -158,7 +161,8 @@
           "src/main/resources/assets/lily_and_juno_project/models/item/stripped_troll_wood_wood.json",
           "src/main/resources/assets/lily_and_juno_project/items/stripped_troll_wood_wood.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodPlanks",
@@ -175,7 +179,8 @@
           "src/main/resources/assets/lily_and_juno_project/models/item/troll_wood_planks.json",
           "src/main/resources/assets/lily_and_juno_project/items/troll_wood_planks.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodLeaves",
@@ -192,7 +197,8 @@
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_leaves.json",
           "src/main/resources/data/lily_and_juno_project/loot_table/blocks/troll_wood_leaves.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodStairs",
@@ -211,7 +217,8 @@
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_stairs.json",
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_stairs_outer.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodSlab",
@@ -230,7 +237,8 @@
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_slab_top.json",
           "src/main/resources/data/lily_and_juno_project/loot_table/blocks/troll_wood_slab.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodFence",
@@ -249,7 +257,8 @@
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_fence_post.json",
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_fence_inventory.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodFenceGate",
@@ -269,7 +278,8 @@
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_fence_gate_wall.json",
           "src/main/resources/assets/lily_and_juno_project/models/item/troll_wood_fence_gate.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodDoor",
@@ -293,7 +303,8 @@
           "src/main/resources/data/lily_and_juno_project/loot_table/blocks/troll_wood_door.json",
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_door_bottom_right_open.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodTrapdoor",
@@ -312,7 +323,8 @@
           "src/main/resources/assets/lily_and_juno_project/items/troll_wood_trapdoor.json",
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_trapdoor.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodPressurePlate",
@@ -330,7 +342,8 @@
           "src/main/java/net/mcreator/lilyandjunoproject/block/TrollWoodPressurePlateBlock.java",
           "src/main/resources/assets/lily_and_juno_project/models/item/troll_wood_pressure_plate.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodButton",
@@ -349,7 +362,8 @@
           "src/main/resources/assets/lily_and_juno_project/items/troll_wood_button.json",
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_button_pressed.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodSign",
@@ -372,7 +386,8 @@
           "src/main/resources/assets/lily_and_juno_project/models/item/troll_wood_sign.json",
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_sign_rot_3.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodHangingSign",
@@ -399,7 +414,8 @@
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_wall_hanging_sign.json",
           "src/main/resources/assets/lily_and_juno_project/models/block/troll_wood_hanging_sign_attached_rot_1.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodBoat",
@@ -413,7 +429,8 @@
           "src/main/resources/assets/lily_and_juno_project/models/item/troll_wood_boat.json",
           "src/main/resources/assets/lily_and_juno_project/items/troll_wood_boat.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodChestBoat",
@@ -427,7 +444,8 @@
           "src/main/java/net/mcreator/lilyandjunoproject/entity/TrollWoodChestBoatEntity.java",
           "src/main/resources/assets/lily_and_juno_project/items/troll_wood_chest_boat.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodLeavesComposting",
@@ -439,7 +457,8 @@
         "files": [
           "src/main/resources/data/lily_and_juno_project/context_int_provider/compostable/troll_wood_leaves_composting.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodWoodRecipe",
@@ -452,7 +471,8 @@
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_wood_recipe.json",
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_wood_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "StrippedTrollWoodWoodRecipe",
@@ -465,7 +485,8 @@
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/stripped_troll_wood_wood_recipe.json",
           "src/main/resources/data/lily_and_juno_project/recipe/stripped_troll_wood_wood_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodPlanksRecipe",
@@ -478,7 +499,8 @@
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_planks_recipe.json",
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_planks_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodStairsRecipe",
@@ -491,7 +513,8 @@
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_stairs_recipe.json",
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_stairs_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodSlabRecipe",
@@ -504,7 +527,8 @@
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_slab_recipe.json",
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_slab_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodFenceRecipe",
@@ -517,7 +541,8 @@
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_fence_recipe.json",
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_fence_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodFenceGateRecipe",
@@ -530,7 +555,8 @@
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_fence_gate_recipe.json",
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_fence_gate_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodDoorRecipe",
@@ -543,7 +569,8 @@
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_door_recipe.json",
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_door_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodTrapdoorRecipe",
@@ -556,7 +583,8 @@
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_trapdoor_recipe.json",
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_trapdoor_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodPressurePlateRecipe",
@@ -569,7 +597,8 @@
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_pressure_plate_recipe.json",
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_pressure_plate_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodButtonRecipe",
@@ -582,7 +611,8 @@
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_button_recipe.json",
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_button_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodSignRecipe",
@@ -595,7 +625,8 @@
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_sign_recipe.json",
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_sign_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodHangingSignRecipe",
@@ -608,7 +639,8 @@
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_hanging_sign_recipe.json",
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_hanging_sign_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodBoatRecipe",
@@ -621,7 +653,8 @@
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_boat_recipe.json",
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_boat_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollWoodChestBoatRecipe",
@@ -634,7 +667,8 @@
           "src/main/resources/data/lily_and_juno_project/recipe/troll_wood_chest_boat_recipe.json",
           "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_wood_chest_boat_recipe.json"
         ]
-      }
+      },
+      "path": "~/TrollWoodFolder"
     },
     {
       "name": "TrollBiome",
@@ -648,6 +682,60 @@
           "src/main/resources/data/lily_and_juno_project/worldgen/material_rule/troll_biome_surface.json",
           "src/main/resources/data/lily_and_juno_project/worldgen/biome/troll_biome.json",
           "src/main/resources/data/lily_and_juno_project/worldgen/placed_feature/troll_biome_tree.json"
+        ]
+      }
+    },
+    {
+      "name": "ResetTrollProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reset_troll_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/procedures/ResetTrollProcedureProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ResetTrollMod",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reset_troll_mod",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/command/ResetTrollModCommand.java"
+        ]
+      }
+    },
+    {
+      "name": "DeathCounter",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "death_counter",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/DeathCounter.java"
+        ]
+      }
+    },
+    {
+      "name": "DeathsCommand",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "deaths_command",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/DeathsCommand.java"
         ]
       }
     }
@@ -667,7 +755,6 @@
       "~TrollWoodFenceGate@CUSTOM:TrollWoodFenceGate",
       "~TrollWoodFence@CUSTOM:TrollWoodFence",
       "~TrollWoodSlab@CUSTOM:TrollWoodSlab",
-      "~TrollWoodStairs@CUSTOM:TrollWoodStairs",
       "~TrollWoodPlanks@CUSTOM:TrollWoodPlanks",
       "~StrippedTrollWoodWood@CUSTOM:StrippedTrollWoodWood",
       "~StrippedTrollWoodLog@CUSTOM:StrippedTrollWoodLog",
@@ -675,6 +762,7 @@
       "~TrollWoodLog@CUSTOM:TrollWoodLog"
     ],
     "BLOCKS:minecraft:blocks_motion_no_leaves": [
+      "~TrollWoodStairs@CUSTOM:TrollWoodStairs",
       "~TrollWoodHangingSign@CUSTOM:TrollWoodHangingSign",
       "~TrollWoodHangingSign@CUSTOM:TrollWoodHangingSign.wall",
       "~TrollWoodPressurePlate@CUSTOM:TrollWoodPressurePlate",
@@ -683,7 +771,6 @@
       "~TrollWoodFenceGate@CUSTOM:TrollWoodFenceGate",
       "~TrollWoodFence@CUSTOM:TrollWoodFence",
       "~TrollWoodSlab@CUSTOM:TrollWoodSlab",
-      "~TrollWoodStairs@CUSTOM:TrollWoodStairs",
       "~TrollWoodPlanks@CUSTOM:TrollWoodPlanks",
       "~StrippedTrollWoodWood@CUSTOM:StrippedTrollWoodWood",
       "~StrippedTrollWoodLog@CUSTOM:StrippedTrollWoodLog",
@@ -715,13 +802,11 @@
       "CUSTOM:TrollWoodPlanks"
     ],
     "BLOCKS:minecraft:mineable/hoe": [
+      "~TrollWoodStairs@CUSTOM:TrollWoodStairs",
       "~TrollWoodLeaves@CUSTOM:TrollWoodLeaves"
     ],
     "BLOCKS:minecraft:leaves": [
       "~TrollWoodLeaves@CUSTOM:TrollWoodLeaves"
-    ],
-    "BLOCKS:minecraft:stairs": [
-      "~TrollWoodStairs@CUSTOM:TrollWoodStairs"
     ],
     "BLOCKS:minecraft:slabs": [
       "~TrollWoodSlab@CUSTOM:TrollWoodSlab"
@@ -771,9 +856,6 @@
     "BIOMES:minecraft:has_structure/igloo": [
       "~TrollBiome@CUSTOM:TrollBiome"
     ],
-    "BIOMES:minecraft:has_structure/stronghold": [
-      "~TrollBiome@CUSTOM:TrollBiome"
-    ],
     "BIOMES:minecraft:has_structure/pillager_outpost": [
       "~TrollBiome@CUSTOM:TrollBiome"
     ],
@@ -794,6 +876,9 @@
     ],
     "BIOMES:minecraft:has_structure/ruined_portal_ocean": [
       "~TrollBiome@CUSTOM:TrollBiome"
+    ],
+    "BLOCKS:minecraft:stairs": [
+      "~TrollWoodStairs@CUSTOM:TrollWoodStairs"
     ]
   },
   "tab_element_order": {},
@@ -859,7 +944,12 @@
   },
   "foldersRoot": {
     "name": "~",
-    "children": []
+    "children": [
+      {
+        "name": "TrollWoodFolder",
+        "children": []
+      }
+    ]
   },
   "workspaceSettings": {
     "modid": "lily_and_juno_project",

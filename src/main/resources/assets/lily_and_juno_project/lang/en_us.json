@@ -27,5 +27,17 @@
   "item.lily_and_juno_project.troll_wood_boat": "Troll Wood Boat",
   "item.lily_and_juno_project.troll_wood_chest_boat": "Troll Wood Boat with Chest",
   "entity.lily_and_juno_project.troll_wood_chest_boat": "Troll Wood Boat with Chest",
-  "biome.lily_and_juno_project.troll_biome": "Troll Biome"
+  "biome.lily_and_juno_project.troll_biome": "Troll Biome",
+  "item.lily_and_juno_project.troll_ore_ingot": "Troll Ore",
+  "item.lily_and_juno_project.troll_ore_ore": "Troll Ore Ore",
+  "item.lily_and_juno_project.troll_ore_block": "Block of Troll Ore",
+  "item.lily_and_juno_project.troll_ore_pickaxe": "Troll Ore Pickaxe",
+  "item.lily_and_juno_project.troll_ore_axe": "Troll Ore Axe",
+  "item.lily_and_juno_project.troll_ore_sword": "Troll Ore Sword",
+  "item.lily_and_juno_project.troll_ore_shovel": "Troll Ore Shovel",
+  "item.lily_and_juno_project.troll_ore_hoe": "Troll Ore Hoe",
+  "item.lily_and_juno_project.troll_ore_armor_chestplate": "Troll Ore Chestplate",
+  "item.lily_and_juno_project.troll_ore_armor_helmet": "Troll Ore Helmet",
+  "item.lily_and_juno_project.troll_ore_armor_boots": "Troll Ore Boots",
+  "item.lily_and_juno_project.troll_ore_armor_leggings": "Troll Ore Leggings"
 }

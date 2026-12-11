@@ -11,6 +11,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.item.*;
 import net.minecraft.core.Direction;
 
+import net.mcreator.lilyandjunoproject.item.*;
 import net.mcreator.lilyandjunoproject.LilyAndJunoProjectMod;
 
 import java.util.function.Function;
@@ -35,6 +36,18 @@ public class LilyAndJunoProjectModItems {
 	public static final DeferredItem<Item> TROLL_WOOD_HANGING_SIGN;
 	public static final DeferredItem<Item> TROLL_WOOD_BOAT;
 	public static final DeferredItem<Item> TROLL_WOOD_CHEST_BOAT;
+	public static final DeferredItem<Item> TROLL_ORE_INGOT;
+	public static final DeferredItem<Item> TROLL_ORE_ORE;
+	public static final DeferredItem<Item> TROLL_ORE_BLOCK;
+	public static final DeferredItem<Item> TROLL_ORE_PICKAXE;
+	public static final DeferredItem<Item> TROLL_ORE_AXE;
+	public static final DeferredItem<Item> TROLL_ORE_SWORD;
+	public static final DeferredItem<Item> TROLL_ORE_SHOVEL;
+	public static final DeferredItem<Item> TROLL_ORE_HOE;
+	public static final DeferredItem<Item> TROLL_ORE_ARMOR_HELMET;
+	public static final DeferredItem<Item> TROLL_ORE_ARMOR_CHESTPLATE;
+	public static final DeferredItem<Item> TROLL_ORE_ARMOR_LEGGINGS;
+	public static final DeferredItem<Item> TROLL_ORE_ARMOR_BOOTS;
 	static {
 		TROLL_WOOD_LOG = block(LilyAndJunoProjectModBlocks.TROLL_WOOD_LOG);
 		TROLL_WOOD_WOOD = block(LilyAndJunoProjectModBlocks.TROLL_WOOD_WOOD);
@@ -54,6 +67,18 @@ public class LilyAndJunoProjectModItems {
 		TROLL_WOOD_HANGING_SIGN = hangingSignBlock(LilyAndJunoProjectModBlocks.TROLL_WOOD_HANGING_SIGN, LilyAndJunoProjectModBlocks.TROLL_WOOD_WALL_HANGING_SIGN, new Item.Properties().stacksTo(16));
 		TROLL_WOOD_BOAT = register("troll_wood_boat", properties -> new BoatItem(LilyAndJunoProjectModEntities.TROLL_WOOD_BOAT.get(), properties.stacksTo(1)));
 		TROLL_WOOD_CHEST_BOAT = register("troll_wood_chest_boat", properties -> new BoatItem(LilyAndJunoProjectModEntities.TROLL_WOOD_CHEST_BOAT.get(), properties.stacksTo(1)));
+		TROLL_ORE_INGOT = register("troll_ore_ingot", TrollOreIngotItem::new);
+		TROLL_ORE_ORE = block(LilyAndJunoProjectModBlocks.TROLL_ORE_ORE);
+		TROLL_ORE_BLOCK = block(LilyAndJunoProjectModBlocks.TROLL_ORE_BLOCK);
+		TROLL_ORE_PICKAXE = register("troll_ore_pickaxe", TrollOrePickaxeItem::new);
+		TROLL_ORE_AXE = register("troll_ore_axe", TrollOreAxeItem::new);
+		TROLL_ORE_SWORD = register("troll_ore_sword", TrollOreSwordItem::new);
+		TROLL_ORE_SHOVEL = register("troll_ore_shovel", TrollOreShovelItem::new);
+		TROLL_ORE_HOE = register("troll_ore_hoe", TrollOreHoeItem::new);
+		TROLL_ORE_ARMOR_HELMET = register("troll_ore_armor_helmet", TrollOreArmorItem.Helmet::new);
+		TROLL_ORE_ARMOR_CHESTPLATE = register("troll_ore_armor_chestplate", TrollOreArmorItem.Chestplate::new);
+		TROLL_ORE_ARMOR_LEGGINGS = register("troll_ore_armor_leggings", TrollOreArmorItem.Leggings::new);
+		TROLL_ORE_ARMOR_BOOTS = register("troll_ore_armor_boots", TrollOreArmorItem.Boots::new);
 	}
 
 	// Start of user code block custom items

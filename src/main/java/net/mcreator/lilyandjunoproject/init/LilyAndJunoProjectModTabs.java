@@ -34,6 +34,8 @@ public class LilyAndJunoProjectModTabs {
 			tabData.accept(LilyAndJunoProjectModBlocks.TROLL_WOOD_TRAPDOOR.get().asItem());
 			tabData.accept(LilyAndJunoProjectModBlocks.TROLL_WOOD_PRESSURE_PLATE.get().asItem());
 			tabData.accept(LilyAndJunoProjectModBlocks.TROLL_WOOD_BUTTON.get().asItem());
+			tabData.accept(LilyAndJunoProjectModBlocks.TROLL_ORE_ORE.get().asItem());
+			tabData.accept(LilyAndJunoProjectModBlocks.TROLL_ORE_BLOCK.get().asItem());
 		} else if (tabData.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
 			tabData.accept(LilyAndJunoProjectModBlocks.TROLL_WOOD_LEAVES.get().asItem());
 		} else if (tabData.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
@@ -42,6 +44,18 @@ public class LilyAndJunoProjectModTabs {
 		} else if (tabData.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
 			tabData.accept(LilyAndJunoProjectModItems.TROLL_WOOD_BOAT.get());
 			tabData.accept(LilyAndJunoProjectModItems.TROLL_WOOD_CHEST_BOAT.get());
+			tabData.accept(LilyAndJunoProjectModItems.TROLL_ORE_PICKAXE.get());
+			tabData.accept(LilyAndJunoProjectModItems.TROLL_ORE_AXE.get());
+			tabData.accept(LilyAndJunoProjectModItems.TROLL_ORE_SHOVEL.get());
+			tabData.accept(LilyAndJunoProjectModItems.TROLL_ORE_HOE.get());
+		} else if (tabData.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+			tabData.accept(LilyAndJunoProjectModItems.TROLL_ORE_INGOT.get());
+		} else if (tabData.getTabKey() == CreativeModeTabs.COMBAT) {
+			tabData.accept(LilyAndJunoProjectModItems.TROLL_ORE_SWORD.get());
+			tabData.accept(LilyAndJunoProjectModItems.TROLL_ORE_ARMOR_HELMET.get());
+			tabData.accept(LilyAndJunoProjectModItems.TROLL_ORE_ARMOR_CHESTPLATE.get());
+			tabData.accept(LilyAndJunoProjectModItems.TROLL_ORE_ARMOR_LEGGINGS.get());
+			tabData.accept(LilyAndJunoProjectModItems.TROLL_ORE_ARMOR_BOOTS.get());
 		}
 	}
 }

@@ -39,6 +39,8 @@ public class LilyAndJunoProjectModBlocks {
 	public static final DeferredBlock<Block> TROLL_WOOD_WALL_SIGN;
 	public static final DeferredBlock<Block> TROLL_WOOD_HANGING_SIGN;
 	public static final DeferredBlock<Block> TROLL_WOOD_WALL_HANGING_SIGN;
+	public static final DeferredBlock<Block> TROLL_ORE_ORE;
+	public static final DeferredBlock<Block> TROLL_ORE_BLOCK;
 	static {
 		TROLL_WOOD_LOG = register("troll_wood_log", TrollWoodLogBlock::new);
 		TROLL_WOOD_WOOD = register("troll_wood_wood", TrollWoodWoodBlock::new);
@@ -58,6 +60,8 @@ public class LilyAndJunoProjectModBlocks {
 		TROLL_WOOD_WALL_SIGN = register("troll_wood_wall_sign", TrollWoodWallSignBlock::new);
 		TROLL_WOOD_HANGING_SIGN = register("troll_wood_hanging_sign", TrollWoodHangingSignBlock::new);
 		TROLL_WOOD_WALL_HANGING_SIGN = register("troll_wood_wall_hanging_sign", TrollWoodWallHangingSignBlock::new);
+		TROLL_ORE_ORE = register("troll_ore_ore", TrollOreOreBlock::new);
+		TROLL_ORE_BLOCK = register("troll_ore_block", TrollOreBlockBlock::new);
 	}
 
 	// Start of user code block custom blocks

@@ -738,12 +738,368 @@
           "src/main/java/net/mcreator/lilyandjunoproject/DeathsCommand.java"
         ]
       }
+    },
+    {
+      "name": "TrollWoodLogBlockDestroyedByPlayer",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_wood_log_block_destroyed_by_player",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/procedures/TrollWoodLogBlockDestroyedByPlayerProcedure.java"
+        ]
+      },
+      "path": "~/TrollWoodFolder"
+    },
+    {
+      "name": "TrollOreIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_ingot.json",
+          "src/main/java/net/mcreator/lilyandjunoproject/item/TrollOreIngotItem.java",
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_ingot.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_ore",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/lilyandjunoproject/block/TrollOreOreBlock.java",
+          "src/main/resources/assets/lily_and_juno_project/models/block/troll_ore_ore.json",
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_ore.json",
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_ore.json",
+          "src/main/resources/data/lily_and_juno_project/worldgen/placed_feature/troll_ore_ore.json",
+          "src/main/resources/data/lily_and_juno_project/worldgen/feature/troll_ore_ore.json",
+          "src/main/resources/data/lily_and_juno_project/neoforge/biome_modifier/troll_ore_ore_biome_modifier.json",
+          "src/main/resources/data/lily_and_juno_project/loot_table/blocks/troll_ore_ore.json",
+          "src/main/resources/assets/lily_and_juno_project/blockstates/troll_ore_ore.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lily_and_juno_project/blockstates/troll_ore_block.json",
+          "src/main/java/net/mcreator/lilyandjunoproject/block/TrollOreBlockBlock.java",
+          "src/main/resources/data/lily_and_juno_project/loot_table/blocks/troll_ore_block.json",
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_block.json",
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_block.json",
+          "src/main/resources/assets/lily_and_juno_project/models/block/troll_ore_block.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreOreBlockRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_ore_block_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_ore_block_recipe.json",
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_ore_block_recipe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreBlockOreRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_block_ore_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_block_ore_recipe.json",
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_block_ore_recipe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreOreSmelting",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_ore_smelting",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_ore_smelting.json",
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_ore_smelting.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOrePickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_pickaxe.json",
+          "src/main/java/net/mcreator/lilyandjunoproject/item/TrollOrePickaxeItem.java",
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_pickaxe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_axe.json",
+          "src/main/java/net/mcreator/lilyandjunoproject/item/TrollOreAxeItem.java",
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_axe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_sword.json",
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_sword.json",
+          "src/main/java/net/mcreator/lilyandjunoproject/item/TrollOreSwordItem.java"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_shovel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_shovel.json",
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_shovel.json",
+          "src/main/java/net/mcreator/lilyandjunoproject/item/TrollOreShovelItem.java"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_hoe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_hoe.json",
+          "src/main/java/net/mcreator/lilyandjunoproject/item/TrollOreHoeItem.java",
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_hoe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOrePickaxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_pickaxe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_pickaxe_recipe.json",
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_pickaxe_recipe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreAxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_axe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_axe_recipe.json",
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_axe_recipe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreSwordRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_sword_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_sword_recipe.json",
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_sword_recipe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreShovelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_shovel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_shovel_recipe.json",
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_shovel_recipe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreHoeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_hoe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_hoe_recipe.json",
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_hoe_recipe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_armor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_armor_chestplate.json",
+          "src/main/java/net/mcreator/lilyandjunoproject/client/renderer/item/TrollOreArmorArmor.java",
+          "src/main/resources/assets/lily_and_juno_project/equipment/troll_ore_armor.json",
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_armor_helmet.json",
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_armor_leggings.json",
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_armor_leggings.json",
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_armor_chestplate.json",
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_armor_boots.json",
+          "src/main/resources/assets/lily_and_juno_project/items/troll_ore_armor_boots.json",
+          "src/main/resources/assets/lily_and_juno_project/models/item/troll_ore_armor_helmet.json",
+          "src/main/java/net/mcreator/lilyandjunoproject/item/TrollOreArmorItem.java"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreArmorHelmetRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_armor_helmet_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_armor_helmet_recipe.json",
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_armor_helmet_recipe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreArmorChestplateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_armor_chestplate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_armor_chestplate_recipe.json",
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_armor_chestplate_recipe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreArmorLeggingsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_armor_leggings_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_armor_leggings_recipe.json",
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_armor_leggings_recipe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
+    },
+    {
+      "name": "TrollOreArmorBootsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "troll_ore_armor_boots_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/lily_and_juno_project/advancement/recipes/troll_ore_armor_boots_recipe.json",
+          "src/main/resources/data/lily_and_juno_project/recipe/troll_ore_armor_boots_recipe.json"
+        ]
+      },
+      "path": "~/TrollOreFolder"
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
     "BLOCKS:minecraft:mineable/axe": [
+      "~TrollWoodLog@CUSTOM:TrollWoodLog",
       "~TrollWoodHangingSign@CUSTOM:TrollWoodHangingSign",
       "~TrollWoodHangingSign@CUSTOM:TrollWoodHangingSign.wall",
       "~TrollWoodSign@CUSTOM:TrollWoodSign.wall",
@@ -758,10 +1114,12 @@
       "~TrollWoodPlanks@CUSTOM:TrollWoodPlanks",
       "~StrippedTrollWoodWood@CUSTOM:StrippedTrollWoodWood",
       "~StrippedTrollWoodLog@CUSTOM:StrippedTrollWoodLog",
-      "~TrollWoodWood@CUSTOM:TrollWoodWood",
-      "~TrollWoodLog@CUSTOM:TrollWoodLog"
+      "~TrollWoodWood@CUSTOM:TrollWoodWood"
     ],
     "BLOCKS:minecraft:blocks_motion_no_leaves": [
+      "~TrollOreBlock@CUSTOM:TrollOreBlock",
+      "~TrollOreOre@CUSTOM:TrollOreOre",
+      "~TrollWoodLog@CUSTOM:TrollWoodLog",
       "~TrollWoodStairs@CUSTOM:TrollWoodStairs",
       "~TrollWoodHangingSign@CUSTOM:TrollWoodHangingSign",
       "~TrollWoodHangingSign@CUSTOM:TrollWoodHangingSign.wall",
@@ -774,8 +1132,7 @@
       "~TrollWoodPlanks@CUSTOM:TrollWoodPlanks",
       "~StrippedTrollWoodWood@CUSTOM:StrippedTrollWoodWood",
       "~StrippedTrollWoodLog@CUSTOM:StrippedTrollWoodLog",
-      "~TrollWoodWood@CUSTOM:TrollWoodWood",
-      "~TrollWoodLog@CUSTOM:TrollWoodLog"
+      "~TrollWoodWood@CUSTOM:TrollWoodWood"
     ],
     "BLOCKS:mod:troll_wood_logs": [
       "CUSTOM:TrollWoodLog",
@@ -879,6 +1236,59 @@
     ],
     "BLOCKS:minecraft:stairs": [
       "~TrollWoodStairs@CUSTOM:TrollWoodStairs"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~TrollOreBlock@CUSTOM:TrollOreBlock",
+      "~TrollOreOre@CUSTOM:TrollOreOre"
+    ],
+    "BLOCKS:minecraft:needs_stone_tool": [
+      "~TrollOreBlock@CUSTOM:TrollOreBlock",
+      "~TrollOreOre@CUSTOM:TrollOreOre"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~TrollOrePickaxe@CUSTOM:TrollOrePickaxe"
+    ],
+    "ITEMS:lily_and_juno_project:troll_ore_pickaxe_repair_items": [
+      "~TrollOrePickaxe@CUSTOM:TrollOreIngot"
+    ],
+    "ITEMS:minecraft:axes": [
+      "~TrollOreAxe@CUSTOM:TrollOreAxe"
+    ],
+    "ITEMS:lily_and_juno_project:troll_ore_axe_repair_items": [
+      "~TrollOreAxe@CUSTOM:TrollOreIngot"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~TrollOreSword@CUSTOM:TrollOreSword"
+    ],
+    "ITEMS:lily_and_juno_project:troll_ore_sword_repair_items": [
+      "~TrollOreSword@CUSTOM:TrollOreIngot"
+    ],
+    "ITEMS:minecraft:shovels": [
+      "~TrollOreShovel@CUSTOM:TrollOreShovel"
+    ],
+    "ITEMS:lily_and_juno_project:troll_ore_shovel_repair_items": [
+      "~TrollOreShovel@CUSTOM:TrollOreIngot"
+    ],
+    "ITEMS:minecraft:hoes": [
+      "~TrollOreHoe@CUSTOM:TrollOreHoe"
+    ],
+    "ITEMS:lily_and_juno_project:troll_ore_hoe_repair_items": [
+      "~TrollOreHoe@CUSTOM:TrollOreIngot"
+    ],
+    "ITEMS:minecraft:head_armor": [
+      "~TrollOreArmor@CUSTOM:TrollOreArmor.helmet"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~TrollOreArmor@CUSTOM:TrollOreArmor.body"
+    ],
+    "ITEMS:minecraft:leg_armor": [
+      "~TrollOreArmor@CUSTOM:TrollOreArmor.legs"
+    ],
+    "ITEMS:minecraft:foot_armor": [
+      "~TrollOreArmor@CUSTOM:TrollOreArmor.boots"
+    ],
+    "ITEMS:lily_and_juno_project:troll_ore_armor_repair_items": [
+      "~TrollOreArmor@CUSTOM:TrollOreIngot"
     ]
   },
   "tab_element_order": {},
@@ -912,7 +1322,19 @@
       "item.lily_and_juno_project.troll_wood_boat": "Troll Wood Boat",
       "item.lily_and_juno_project.troll_wood_chest_boat": "Troll Wood Boat with Chest",
       "entity.lily_and_juno_project.troll_wood_chest_boat": "Troll Wood Boat with Chest",
-      "biome.lily_and_juno_project.troll_biome": "Troll Biome"
+      "biome.lily_and_juno_project.troll_biome": "Troll Biome",
+      "item.lily_and_juno_project.troll_ore_ingot": "Troll Ore",
+      "item.lily_and_juno_project.troll_ore_ore": "Troll Ore Ore",
+      "item.lily_and_juno_project.troll_ore_block": "Block of Troll Ore",
+      "item.lily_and_juno_project.troll_ore_pickaxe": "Troll Ore Pickaxe",
+      "item.lily_and_juno_project.troll_ore_axe": "Troll Ore Axe",
+      "item.lily_and_juno_project.troll_ore_sword": "Troll Ore Sword",
+      "item.lily_and_juno_project.troll_ore_shovel": "Troll Ore Shovel",
+      "item.lily_and_juno_project.troll_ore_hoe": "Troll Ore Hoe",
+      "item.lily_and_juno_project.troll_ore_armor_chestplate": "Troll Ore Chestplate",
+      "item.lily_and_juno_project.troll_ore_armor_helmet": "Troll Ore Helmet",
+      "item.lily_and_juno_project.troll_ore_armor_boots": "Troll Ore Boots",
+      "item.lily_and_juno_project.troll_ore_armor_leggings": "Troll Ore Leggings"
     }
   },
   "metadata": {
@@ -947,6 +1369,10 @@
     "children": [
       {
         "name": "TrollWoodFolder",
+        "children": []
+      },
+      {
+        "name": "TrollOreFolder",
         "children": []
       }
     ]
